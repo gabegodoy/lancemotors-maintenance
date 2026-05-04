@@ -4,77 +4,100 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Lance Motors — Em manutenção</title>
-  <meta name="description" content="O site da Lance Motors está em manutenção. Em breve, uma nova experiência para você dar o seu lance." />
-  <meta property="og:title" content="Lance Motors — Em manutenção" />
-  <meta property="og:description" content="Estamos preparando algo novo. Volte em breve." />
+
+  <title>Lance Motors — Em breve</title>
+  <meta name="description" content="Negociação de veículos como deveria ser. Mais visibilidade para quem vende. Mais oportunidade para quem compra." />
+
+  <link rel="canonical" href="https://gabegodoy.github.io/lancemotors-maintenance/" />
+
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="logo.jpg" />
-  <meta name="theme-color" content="#0a0a0c" />
+  <meta property="og:site_name" content="Lance Motors" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://gabegodoy.github.io/lancemotors-maintenance/" />
+  <meta property="og:title" content="Lance Motors — Em breve" />
+  <meta property="og:description" content="Negociação de veículos como deveria ser. Mais visibilidade para quem vende. Mais oportunidade para quem compra." />
+  <meta property="og:image" content="https://gabegodoy.github.io/lancemotors-maintenance/logo.jpg" />
+  <meta property="og:image:secure_url" content="https://gabegodoy.github.io/lancemotors-maintenance/logo.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="850" />
+  <meta property="og:image:height" content="850" />
+  <meta property="og:image:alt" content="Lance Motors — logotipo" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Lance Motors — Em breve" />
+  <meta name="twitter:description" content="Negociação de veículos como deveria ser. A plataforma está chegando." />
+  <meta name="twitter:image" content="https://gabegodoy.github.io/lancemotors-maintenance/logo.jpg" />
+  <meta name="twitter:image:alt" content="Lance Motors — logotipo" />
+
+  <meta name="theme-color" content="#000000" />
+
   <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="apple-touch-icon" href="logo.jpg" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --bg-deep: #000000;
-      --bg-mid: #0a0a0a;
-      --bg-soft: #161616;
+      --bg: #000000;
+      --bg-soft: #0a0a0a;
       --line: rgba(255, 255, 255, 0.1);
+      --line-strong: rgba(255, 255, 255, 0.2);
       --text: #ffffff;
       --text-dim: rgba(255, 255, 255, 0.6);
+      --text-muted: rgba(255, 255, 255, 0.4);
       --accent: #ff7a01;
       --accent-2: #ff9a3d;
       --accent-glow: rgba(255, 122, 1, 0.4);
     }
 
-    html,
-    body {
-      height: 100%;
-    }
+    html, body { height: 100%; }
 
     body {
       font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       color: var(--text);
-      background: var(--bg-deep);
+      background: var(--bg);
       min-height: 100vh;
       overflow-x: hidden;
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
-      position: relative;
     }
 
-    body::before {
-      content: "";
+    .bg-glow {
       position: fixed;
       inset: 0;
+      z-index: -3;
       background:
-        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(255, 122, 1, 0.18), transparent 60%),
-        radial-gradient(ellipse 60% 40% at 80% 100%, rgba(255, 122, 1, 0.10), transparent 60%),
-        linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-mid) 100%);
-      z-index: -2;
+        radial-gradient(ellipse 60% 50% at 70% 35%, rgba(255, 122, 1, 0.20), transparent 60%),
+        radial-gradient(ellipse 40% 40% at 8% 90%, rgba(255, 122, 1, 0.10), transparent 60%);
+      pointer-events: none;
     }
 
-    body::after {
-      content: "";
+    .bg-grid {
       position: fixed;
       inset: 0;
+      z-index: -2;
       background-image:
         linear-gradient(var(--line) 1px, transparent 1px),
         linear-gradient(90deg, var(--line) 1px, transparent 1px);
-      background-size: 60px 60px;
-      mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, #000 30%, transparent 80%);
-      -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, #000 30%, transparent 80%);
-      opacity: 0.45;
+      background-size: 80px 80px;
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, #000 30%, transparent 80%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, #000 30%, transparent 80%);
+      opacity: 0.4;
+      pointer-events: none;
+    }
+
+    .bg-road {
+      position: fixed;
+      bottom: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1100px, 110vw);
+      height: 320px;
       z-index: -1;
+      opacity: 0.22;
       pointer-events: none;
     }
 
@@ -82,7 +105,8 @@
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      padding: 32px clamp(20px, 5vw, 64px);
+      padding: 20px clamp(20px, 5vw, 64px);
+      position: relative;
     }
 
     header {
@@ -90,23 +114,21 @@
       align-items: center;
       justify-content: space-between;
       gap: 24px;
+      margin-bottom: 12px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 14px;
-      font-family: "Space Grotesk", sans-serif;
-      font-weight: 700;
-      letter-spacing: 0.02em;
+      gap: 12px;
     }
 
     .brand-mark {
-      width: 44px;
-      height: 44px;
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
       overflow: hidden;
-      box-shadow: 0 8px 28px var(--accent-glow);
+      box-shadow: 0 6px 20px var(--accent-glow);
       flex-shrink: 0;
     }
 
@@ -118,19 +140,11 @@
     }
 
     .brand-text {
+      font-family: "Manrope", sans-serif;
+      font-weight: 800;
       font-size: 18px;
+      letter-spacing: -0.01em;
       color: var(--text);
-    }
-
-    .brand-text small {
-      display: block;
-      font-family: "Inter", sans-serif;
-      font-weight: 400;
-      font-size: 11px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--text-dim);
-      margin-top: 2px;
     }
 
     .status-pill {
@@ -138,14 +152,16 @@
       align-items: center;
       gap: 8px;
       padding: 8px 14px;
-      border: 1px solid var(--line);
+      border: 1px solid var(--line-strong);
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.03);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
+      font-family: "Manrope", sans-serif;
       font-size: 12px;
-      font-weight: 500;
-      letter-spacing: 0.04em;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
       color: var(--text-dim);
     }
 
@@ -154,7 +170,6 @@
       height: 8px;
       border-radius: 50%;
       background: var(--accent);
-      box-shadow: 0 0 0 0 var(--accent-glow);
       animation: pulse 2s infinite;
     }
 
@@ -166,63 +181,53 @@
 
     main {
       flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      max-width: 920px;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      align-items: center;
+      gap: 48px;
+      max-width: 1240px;
       margin: 0 auto;
       width: 100%;
-      padding: 64px 0;
+      padding: 8px 0 12px;
     }
 
-    .hero-mark {
-      width: 96px;
-      height: 96px;
-      border-radius: 50%;
-      overflow: hidden;
-      margin-bottom: 32px;
-      box-shadow: 0 20px 60px var(--accent-glow);
-      animation: float 6s ease-in-out infinite;
+    .hero-copy {
+      max-width: 600px;
+      animation: fadeUp 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
     }
 
-    .hero-mark img {
-      width: 100%;
-      height: 100%;
-      display: block;
-      object-fit: cover;
-    }
-
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-6px); }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
+      font-family: "Manrope", sans-serif;
       font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.22em;
+      font-weight: 700;
+      letter-spacing: 0.28em;
       text-transform: uppercase;
       color: var(--accent);
-      margin-bottom: 24px;
+      margin-bottom: 18px;
     }
 
     .eyebrow::before {
       content: "";
-      width: 28px;
+      width: 32px;
       height: 1px;
       background: var(--accent);
     }
 
     h1 {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: clamp(40px, 7vw, 76px);
-      font-weight: 700;
-      line-height: 1.05;
-      letter-spacing: -0.02em;
-      margin-bottom: 24px;
+      font-family: "Manrope", sans-serif;
+      font-size: clamp(36px, 5.4vw, 64px);
+      font-weight: 800;
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+      margin-bottom: 16px;
     }
 
     h1 .accent {
@@ -230,20 +235,26 @@
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
+      display: inline-block;
     }
 
     .lead {
-      font-size: clamp(16px, 1.6vw, 19px);
+      font-size: clamp(15px, 1.3vw, 17px);
       color: var(--text-dim);
-      max-width: 620px;
-      margin-bottom: 48px;
+      max-width: 540px;
+      margin-bottom: 24px;
+    }
+
+    .lead strong {
+      color: var(--text);
+      font-weight: 600;
     }
 
     .actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 64px;
+      gap: 12px;
+      margin-bottom: 28px;
     }
 
     .btn {
@@ -252,26 +263,34 @@
       gap: 10px;
       padding: 14px 22px;
       border-radius: 12px;
-      font-weight: 600;
+      font-family: "Manrope", sans-serif;
+      font-weight: 700;
       font-size: 14px;
+      letter-spacing: 0.01em;
       text-decoration: none;
-      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
       border: 1px solid transparent;
+      cursor: pointer;
     }
 
     .btn-primary {
       background: var(--accent);
-      color: #000000;
+      color: #000;
       box-shadow: 0 10px 30px var(--accent-glow);
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-2);
     }
 
     .btn-primary:hover {
       transform: translateY(-2px);
       box-shadow: 0 14px 36px var(--accent-glow);
+      background: var(--accent-2);
+    }
+
+    .btn-primary svg {
+      transition: transform 0.18s ease;
+    }
+
+    .btn-primary:hover svg {
+      transform: translateX(3px);
     }
 
     .btn-ghost {
@@ -292,60 +311,115 @@
       height: 16px;
     }
 
-    .info-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1px;
-      background: var(--line);
-      border: 1px solid var(--line);
-      border-radius: 16px;
+    .manifesto {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-family: "Manrope", sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+
+    .manifesto span:not(.dot) {
+      transition: color 0.3s ease, transform 0.3s ease;
+      cursor: default;
+    }
+
+    .manifesto span:not(.dot):hover {
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .manifesto .dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .hero-art {
+      position: relative;
+      aspect-ratio: 6 / 4;
+      width: 100%;
+      max-width: 540px;
+      justify-self: end;
+      animation: fadeUp 1s 0.15s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    }
+
+    .hero-art::before {
+      content: "";
+      position: absolute;
+      inset: 6% 8% auto 8%;
+      bottom: 12%;
+      top: auto;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 122, 1, 0.5), transparent);
+    }
+
+    .hero-art::after {
+      content: "";
+      position: absolute;
+      inset: 18% 18% auto 18%;
+      bottom: 7%;
+      top: auto;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.12), transparent);
+    }
+
+    .speed-lines {
+      position: absolute;
+      top: 18%;
+      left: 0;
+      width: 100%;
+      height: 60%;
+      pointer-events: none;
       overflow: hidden;
     }
 
-    .info-cell {
-      padding: 22px 24px;
-      background: rgba(0, 0, 0, 0.6);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+    .speed-line {
+      position: absolute;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      border-radius: 2px;
+      opacity: 0;
+      animation: zoom 2.6s linear infinite;
     }
 
-    .info-cell .label {
+    .speed-line:nth-child(1) { top: 8%;  width: 80px; animation-delay: 0s; }
+    .speed-line:nth-child(2) { top: 26%; width: 50px; animation-delay: 0.5s; }
+    .speed-line:nth-child(3) { top: 48%; width: 110px; animation-delay: 1s; }
+    .speed-line:nth-child(4) { top: 70%; width: 60px; animation-delay: 1.5s; }
+    .speed-line:nth-child(5) { top: 90%; width: 90px; animation-delay: 2s; }
+
+    @keyframes zoom {
+      0% { transform: translateX(-130%); opacity: 0; }
+      30% { opacity: 0.85; }
+      80% { opacity: 0.85; }
+      100% { transform: translateX(130%); opacity: 0; }
+    }
+
+    .car-stage {
+      position: absolute;
+      inset: 0;
       display: flex;
       align-items: center;
-      gap: 8px;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--text-dim);
-      margin-bottom: 10px;
+      justify-content: center;
     }
 
-    .info-cell .label svg {
-      width: 14px;
-      height: 14px;
-      stroke: var(--accent);
-      fill: none;
-      stroke-width: 2;
+    .car-svg {
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 30px 60px rgba(255, 122, 1, 0.28));
+      animation: bob 6s ease-in-out infinite;
     }
 
-    .info-cell .value {
-      font-size: 15px;
-      color: var(--text);
-      font-weight: 500;
-      line-height: 1.45;
-    }
-
-    .info-cell .value a {
-      color: var(--text);
-      text-decoration: none;
-      border-bottom: 1px solid transparent;
-      transition: border-color 0.18s ease, color 0.18s ease;
-    }
-
-    .info-cell .value a:hover {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
+    @keyframes bob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
     }
 
     footer {
@@ -354,10 +428,11 @@
       gap: 16px 28px;
       align-items: center;
       justify-content: space-between;
-      padding-top: 28px;
+      padding-top: 16px;
       border-top: 1px solid var(--line);
-      font-size: 13px;
-      color: var(--text-dim);
+      margin-top: 16px;
+      font-size: 12px;
+      color: var(--text-muted);
     }
 
     footer a {
@@ -366,14 +441,26 @@
       transition: color 0.18s ease;
     }
 
-    footer a:hover {
-      color: var(--text);
-    }
+    footer a:hover { color: var(--text); }
 
     .footer-meta {
       display: flex;
       flex-wrap: wrap;
       gap: 18px;
+    }
+
+    @media (max-width: 920px) {
+      main {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .hero-art {
+        max-width: 440px;
+        margin: 0 auto;
+        justify-self: center;
+        order: -1;
+      }
+      .hero-copy { max-width: none; }
     }
 
     @media (max-width: 600px) {
@@ -385,127 +472,194 @@
         flex-direction: column;
         align-items: stretch;
       }
-      .btn {
-        justify-content: center;
+      .btn { justify-content: center; }
+      .manifesto {
+        font-size: 11px;
+        letter-spacing: 0.32em;
+        gap: 12px;
+        flex-wrap: wrap;
       }
       footer {
         flex-direction: column;
         align-items: flex-start;
       }
-      .hero-mark {
-        width: 76px;
-        height: 76px;
-      }
     }
 
     @media (prefers-reduced-motion: reduce) {
       .status-dot,
-      .hero-mark {
+      .car-svg,
+      .speed-line,
+      .hero-copy,
+      .hero-art {
         animation: none;
       }
-      .btn {
-        transition: none;
-      }
+      .btn,
+      .btn-primary svg,
+      .manifesto span:not(.dot) { transition: none; }
     }
   </style>
 </head>
 <body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <svg class="bg-road" viewBox="0 0 1100 320" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
+    <line x1="120" y1="320" x2="510" y2="0" stroke="rgba(255,255,255,0.45)" stroke-width="1.2" />
+    <line x1="980" y1="320" x2="590" y2="0" stroke="rgba(255,255,255,0.45)" stroke-width="1.2" />
+    <line x1="550" y1="320" x2="550" y2="0" stroke="rgba(255, 122, 1, 0.85)" stroke-width="2.5" stroke-dasharray="14 18" />
+  </svg>
+
   <div class="page">
     <header>
       <div class="brand">
         <div class="brand-mark" aria-hidden="true">
           <img src="logo.jpg" alt="" />
         </div>
-        <div class="brand-text">
-          Lance Motors
-          <small>Florianópolis · SC</small>
-        </div>
+        <div class="brand-text">Lance Motors</div>
       </div>
 
       <div class="status-pill" role="status" aria-live="polite">
         <span class="status-dot" aria-hidden="true"></span>
-        Site em manutenção
+        Em breve
       </div>
     </header>
 
     <main>
-      <!-- <div class="hero-mark" aria-hidden="true">
-        <img src="logo.jpg" alt="Lance Motors" />
-      </div> -->
+      <div class="hero-copy">
+        <span class="eyebrow">Estamos chegando</span>
+        <h1>
+          Negociação de veículos<br />
+          <span class="accent">como deveria ser.</span>
+        </h1>
+        <p class="lead">
+          <strong>Mais visibilidade para quem vende.</strong> <strong>Mais oportunidade para quem compra.</strong>
+          A plataforma está em construção — entre na lista e seja avisado no lançamento.
+        </p>
 
-      <span class="eyebrow">Estamos preparando algo novo</span>
-      <h1>
-        Em breve, uma nova forma<br />
-        de dar o seu <span class="accent">lance</span>.
-      </h1>
-      <p class="lead">
-        Nosso site está passando por uma atualização para oferecer uma experiência ainda
-        melhor de compra, venda e negociação de veículos. Enquanto finalizamos os
-        ajustes, você pode falar com a gente pelos canais abaixo.
-      </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.instagram.com/lancemotorsbr/" target="_blank" rel="noopener">
+            Acompanhe no Instagram
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+          <a class="btn btn-ghost" href="mailto:contato@lancemotors.com.br">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            Fale com a gente
+          </a>
+        </div>
 
-      <div class="actions">
-        <a class="btn btn-primary" href="https://www.instagram.com/lancemotorsbr/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-          </svg>
-          Siga no Instagram
-        </a>
-        <a class="btn btn-ghost" href="mailto:contato@lancemotors.com.br">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-            <polyline points="22,6 12,13 2,6" />
-          </svg>
-          Fale por e-mail
-        </a>
+        <div class="manifesto" aria-label="Entre. Negocie. Evolua.">
+          <span>Entre</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>Negocie</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>Evolua</span>
+        </div>
       </div>
 
-      <section class="info-grid" aria-label="Informações de contato">
-        <div class="info-cell">
-          <div class="label">
-            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Endereço
-          </div>
-          <div class="value">
-            Av. Pref. Osmar Cunha, 416 · Sala 1108<br />
-            Centro · Florianópolis/SC · 88015-100
-          </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="speed-lines">
+          <span class="speed-line"></span>
+          <span class="speed-line"></span>
+          <span class="speed-line"></span>
+          <span class="speed-line"></span>
+          <span class="speed-line"></span>
         </div>
-        <div class="info-cell">
-          <div class="label">
-            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>
-            Instagram
-          </div>
-          <div class="value">
-            <a href="https://www.instagram.com/lancemotorsbr/" target="_blank" rel="noopener">@lancemotorsbr</a>
-          </div>
+        <div class="car-stage">
+          <svg class="car-svg" viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffae5c" />
+                <stop offset="55%" stop-color="#ff7a01" />
+                <stop offset="100%" stop-color="#d65f00" />
+              </linearGradient>
+              <linearGradient id="windowGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="rgba(0,0,0,0.85)" />
+                <stop offset="100%" stop-color="rgba(20,20,30,0.45)" />
+              </linearGradient>
+              <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="rgba(255, 122, 1, 0)" />
+                <stop offset="50%" stop-color="rgba(255, 122, 1, 0.55)" />
+                <stop offset="100%" stop-color="rgba(255, 122, 1, 0)" />
+              </linearGradient>
+            </defs>
+
+            <ellipse cx="300" cy="278" rx="230" ry="14" fill="rgba(255, 122, 1, 0.22)" />
+            <ellipse cx="300" cy="282" rx="180" ry="6" fill="rgba(255, 122, 1, 0.18)" />
+
+            <path d="M 70 232
+                     L 70 200
+                     Q 72 180 96 174
+                     L 158 168
+                     Q 178 130 230 122
+                     L 350 118
+                     Q 408 122 442 150
+                     L 488 170
+                     L 528 178
+                     Q 544 184 544 204
+                     L 544 232
+                     Z"
+                  fill="url(#bodyGrad)" />
+
+            <path d="M 184 168
+                     Q 200 132 240 126
+                     L 350 124
+                     Q 386 128 408 152
+                     L 422 168
+                     Z"
+                  fill="url(#windowGrad)" />
+
+            <line x1="294" y1="125" x2="294" y2="168" stroke="#ff7a01" stroke-width="3" stroke-linecap="round" />
+
+            <line x1="240" y1="172" x2="240" y2="226" stroke="rgba(0,0,0,0.32)" stroke-width="1.5" />
+            <line x1="350" y1="170" x2="350" y2="226" stroke="rgba(0,0,0,0.32)" stroke-width="1.5" />
+
+            <path d="M 442 168 L 488 175 L 528 180" fill="none" stroke="rgba(0,0,0,0.22)" stroke-width="1.2" />
+
+            <ellipse cx="522" cy="194" rx="14" ry="6" fill="#ffffff" />
+            <ellipse cx="522" cy="194" rx="8" ry="3" fill="#fff5d6" />
+
+            <rect x="78" y="188" width="14" height="9" rx="2" fill="#ffffff" opacity="0.85" />
+            <rect x="80" y="190" width="10" height="5" rx="1" fill="#ffd6c2" opacity="0.9" />
+
+            <path d="M 110 232 Q 145 196 180 232 Z" fill="rgba(0,0,0,0.3)" />
+            <path d="M 420 232 Q 455 196 490 232 Z" fill="rgba(0,0,0,0.3)" />
+
+            <circle cx="455" cy="232" r="34" fill="#0a0a0a" stroke="#ff7a01" stroke-width="2" />
+            <circle cx="455" cy="232" r="22" fill="#161616" />
+            <g transform="translate(455 232)">
+              <circle r="6" fill="#ff7a01" />
+              <line x1="-18" y1="0" x2="18" y2="0" stroke="#2a2a2a" stroke-width="2" stroke-linecap="round" />
+              <line x1="0" y1="-18" x2="0" y2="18" stroke="#2a2a2a" stroke-width="2" stroke-linecap="round" />
+              <line x1="-13" y1="-13" x2="13" y2="13" stroke="#2a2a2a" stroke-width="2" stroke-linecap="round" />
+              <line x1="-13" y1="13" x2="13" y2="-13" stroke="#2a2a2a" stroke-width="2" stroke-linecap="round" />
+            </g>
+
+            <circle cx="145" cy="232" r="34" fill="#0a0a0a" stroke="#ff7a01" stroke-width="2" />
+            <circle cx="145" cy="232" r="22" fill="#161616" />
+            <g transform="translate(145 232)">
+              <circle r="6" fill="#ff7a01" />
+              <line x1="-18" y1="0" x2="18" y2="0" stroke="#2a2a2a" stroke-width="2" stroke-linecap="round" />
+              <line x1="0" y1="-18" x2="0" y2="18" stroke="#2a2a2a" stroke-width="2" stroke-linecap="round" />
+              <line x1="-13" y1="-13" x2="13" y2="13" stroke="#2a2a2a" stroke-width="2" stroke-linecap="round" />
+              <line x1="-13" y1="13" x2="13" y2="-13" stroke="#2a2a2a" stroke-width="2" stroke-linecap="round" />
+            </g>
+
+            <rect x="60" y="222" width="20" height="3" rx="1.5" fill="url(#glow)" />
+          </svg>
         </div>
-        <div class="info-cell">
-          <div class="label">
-            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            E-mail
-          </div>
-          <div class="value">
-            <a href="mailto:contato@lancemotors.com.br">contato@lancemotors.com.br</a>
-          </div>
-        </div>
-        <div class="info-cell">
-          <div class="label">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            Previsão de retorno
-          </div>
-          <div class="value">Em breve</div>
-        </div>
-      </section>
+      </div>
     </main>
 
     <footer>
       <div>© <span id="year">2026</span> Lance Motors Ltda · CNPJ 60.610.760/0001-42</div>
       <div class="footer-meta">
-        <a href="https://www.instagram.com/lancemotorsbr/" target="_blank" rel="noopener">Instagram</a>
-        <a href="mailto:contato@lancemotors.com.br">Contato</a>
+        <a href="https://www.instagram.com/lancemotorsbr/" target="_blank" rel="noopener">@lancemotorsbr</a>
+        <a href="mailto:contato@lancemotors.com.br">contato@lancemotors.com.br</a>
       </div>
     </footer>
   </div>
